@@ -25,7 +25,7 @@ There is useful information here too: http://aralbalkan.com/1675
 
 While it'll be useful to have a .app file, we may also want to be able to run things from the command line, so we need to investigate whether we can launch the python interpreter inside the .app file and have access to all the installed modules. If so, then this can also serve as a self-contained Python distribution!
 
-I've started to compile simple examples here:  - to compile,https://github.com/astrofrog/py2app-experiments just run::
+I've started to compile simple examples here: https://github.com/astrofrog/py2app-experiments - to compile, just run::
 
     python setup.py py2app
 
