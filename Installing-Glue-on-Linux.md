@@ -1,5 +1,5 @@
 Ubuntu 12.04 64-bit
-===================
+-------------------
 
 The dependencies are installed with:
 
