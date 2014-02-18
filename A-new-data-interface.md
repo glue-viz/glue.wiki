@@ -14,6 +14,10 @@ The interface described below is pseudocode, and not yet an actual API. It descr
 
 `data.stats(component_id)`: Summary statistics for a particular component, including min, max, median, std, mean, 5/95% percentile, number of finite records.
 
+Only a subset of these features are needed to do everything Glue does at the moment:
+- the reducer function for aggregate isn't needed
+- slab isn't needed
+
 ## Basic operations on subsets
 
 Subsets would also provide the `aggregate` and `stats` functions.
