@@ -28,3 +28,7 @@ The complexity of a subset determines how difficult it is to perform aggregation
 * Boolean combinations of the above
 
 Note also that some components in a dataset are derived fields, created by passing 1 or more other components through an arbitrary transformation function
+
+## Other ideas
+
+For expensive operations, you can imagine yielding a sequence of increasingly-accurate results. Glue could render the "first impression" of a histogram immediately, and then improve the rendering over time as long as the user wants to wait.
