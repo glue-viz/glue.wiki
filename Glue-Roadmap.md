@@ -4,7 +4,7 @@
 
 The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STScI on February 16-19. These use cases include:
 
- * Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small spatial region when extracting the spectrum); collapsing the cube to create moment maps, maximum-intensity projections, etc; the ability to fit basic line profiles to extracted spectra; add the ability to smooth data when dealing with low-signal data cubes. 
+ * Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small rectangular or circular region when extracting the spectrum); collapsing the cube to create moment/maximum intensity projections; the ability to fit basic gaussian/lorentzian line profiles to extracted spectra; add the ability to smooth data with gaussian/tophat kernels when dealing with low-signal data cubes. 
 
  * Support for investigating multi-object spectroscopic data: users should be able to display an overview 2D image, and easily see what locations contain spectra. Users should be able to click on those points to examine the spectra.
 
