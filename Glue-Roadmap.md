@@ -1,6 +1,6 @@
-**Updated February 19, 2014**
+*Updated February 19, 2014*
 
-## Near-term goals (next 8 weeks)
+## Near-term goals (Feb-April 2014)
 
 The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STSCI on February 16-19. These use cases include:
 
@@ -14,7 +14,7 @@ Developing these features will involve getting regular feedback from other STScI
 
 Parallel to this effort, we will prepare Glue for a first labeled release (v0.1), with a release goal of April 1, 2014. This aim of this release is to ensure Glue's current functionality is well-documented. This will depend on feedback from test users at STScI.
 
-## Mid-term goals (2-4 months)
+## Mid-term goals (2-6 months)
 
 We have been brainstorming about a new interface for integrating Glue with data sources that are too big (or too remote) to permit loading all data into RAM (e.g., databases, the virtual observatory, the yt package for astrophysical simulation analysis, ALMA cubes). The basic idea involves dealing only with small subsets of data, or data aggregates, to minimize data throughput requirements. We would like to flesh out this idea.
 
