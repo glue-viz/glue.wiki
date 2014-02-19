@@ -2,7 +2,7 @@
 
 ## Near-term goals (Feb-April 2014)
 
-The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STSCI on February 16-19. These use cases include:
+The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STScI on February 16-19. These use cases include:
 
 Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small spatial region when extracting the spectrum); collapsing the cube to create moment maps, maximum-intensity projections, etc; the ability to fit basic line profiles to extracted spectra; add the ability to smooth data when dealing with low-signal data cubes. 
 
