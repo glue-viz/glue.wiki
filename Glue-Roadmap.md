@@ -25,9 +25,12 @@ We have also discussed building a browser-frontend interface for Glue. This woul
 
 Finally, we would like to implement the ability to export sessions to human-readable scripts that allow users to replicate plots from a scripted environment. Glue already exports sessions to JSON documents, but we would like to develop a format which is easier for users to digest.
 
-STScI Actions:
+## STScI Actions:
 
-1) provide Chris with example data sets to use as test cases for the above described functionality.
-2) Install Glue generally at STScI for staff to start using so they can provide feedback on ongoing developments. In particular, this step is necessary for users to identify what gaps in documentation or features need to be filled before a release of Glue is made.
-3) Investigate whether Qt can be bundled with Ureka (either by eventually migrating Ureka to use Anaconda as a basis, or by supporting Qt directly). If it is feasible to distribute Qt, this lessens the importance of a web-based UI (though does not remove all drivers for it)
-4) provide Chris with more specifics on how the near-term features should work in detail.
+1. Provide Chris with example data sets to use as test cases for the above described functionality.
+
+2. Install Glue generally at STScI for staff to start using so they can provide feedback on ongoing developments. In particular, this step is necessary for users to identify what gaps in documentation or features need to be filled before a release of Glue is made.
+ 
+3.  Investigate whether Qt can be bundled with Ureka (either by eventually migrating Ureka to use Anaconda as a basis, or by supporting Qt directly). If it is feasible to distribute Qt, this lessens the importance of a web-based UI (though does not remove all drivers for it)
+  
+4.  Provide Chris with more specifics on how the near-term features should work in detail.
