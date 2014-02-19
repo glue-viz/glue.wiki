@@ -1,0 +1,23 @@
+** Updated February 19, 2014 **
+
+## Near-term goals (next 8 weeks)
+
+The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STSCI on February 16-19. These use cases include:
+
+Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small spatial region when extracting the spectrum); collapsing the cube to create moment maps, maximum-intensity projections, etc; the ability to fit basic line profiles to extracted spectra; add the ability to smooth data when dealing with low-signal data cubes. 
+
+Support for investigating multi-object spectroscopic data: users should be able to display an overview 2D image, and easily see what locations contain spectra. Users should be able to click on those points to examine the spectra.
+
+Adding support for a new type of data linkage: users should be able to select a single point from a scatter plot, and view "thumbnail" details about that point (for example, a postage stamp or spectrum corresponding to the selected record). These thumbnails may be embedded in the catalog itself, or might be views into another image or cube.
+
+Developing these features will involve getting regular feedback from other STScI scientists and engineers, as well as relevant test datasets. We are planning to hold bi-weekly teleconferences to discuss ongoing development.
+
+Parallel to this effort, we will prepare Glue for a first labeled release (v0.1), with a release goal of April 1, 2014. This aim of this release is to ensure Glue's current functionality is well-documented. This will depend on feedback from test users at STScI.
+
+## Mid-term goals (2-4 months)
+
+We have been brainstorming about a new interface for integrating Glue with data sources that are too big (or too remote) to permit loading all data into RAM (e.g., databases, the virtual observatory, the yt package for astrophysical simulation analysis, ALMA cubes). The basic idea involves dealing only with small subsets of data, or data aggregates, to minimize data throughput requirements. We would like to flesh out this idea.
+
+We have also discussed building a browser-frontend interface for Glue. This would circumvent Glue's dependence on Qt, and also open up the possibility of running Glue remotely. We decided that this isn't currently a high-priority for JWST, assuming we find an easy way to distribute the Qt framework to users. If that proves difficult, then the browser frontend might be given higher priority.
+
+Finally, we would like to implement the ability to export sessions to human-readable scripts that allow users to replicate plots from a scripted environment. Glue already exports sessions to JSON documents, but we would like to develop a format which is easier for users to digest.
