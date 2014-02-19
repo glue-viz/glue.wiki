@@ -16,6 +16,9 @@ Parallel to this effort, we will prepare Glue for a first labeled release (v0.1)
 
 ## Mid-term goals (2-6 months)
 
+We discussed making it easy to develop analysis plugins to, e.g., interface with common analysis packages like PyRAF. It's infeasible for us to implement all the kinds of analyses users might be interested in performing, so it would be nice if it were easy for users to develop such utilities themselves. Glue already has a basic framework for adding plugins, but we will need to add additional plugin hooks, as well as a utility for easily 
+defining basic UI controllers.
+
 We have been brainstorming about a new interface for integrating Glue with data sources that are too big (or too remote) to permit loading all data into RAM (e.g., databases, the virtual observatory, the yt package for astrophysical simulation analysis, ALMA cubes). The basic idea involves dealing only with small subsets of data, or data aggregates, to minimize data throughput requirements. We would like to flesh out this idea.
 
 We have also discussed building a browser-frontend interface for Glue. This would circumvent Glue's dependence on Qt, and also open up the possibility of running Glue remotely. We decided that this isn't currently a high-priority for JWST, assuming we find an easy way to distribute the Qt framework to users. If that proves difficult, then the browser frontend might be given higher priority.
