@@ -1,4 +1,4 @@
-** Updated February 19, 2014 **
+**Updated February 19, 2014**
 
 ## Near-term goals (next 8 weeks)
 
