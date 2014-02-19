@@ -4,11 +4,11 @@
 
 The near-term development of Glue will be driven by some of the specific JWST use cases discussed during CNB's visit to STScI on February 16-19. These use cases include:
 
-Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small spatial region when extracting the spectrum); collapsing the cube to create moment maps, maximum-intensity projections, etc; the ability to fit basic line profiles to extracted spectra; add the ability to smooth data when dealing with low-signal data cubes. 
+ * Increased functionality when interacting with spectral data cubes. Glue currently allows users to extract basic PV or PP slices from PPV cubes. We will add new features like: allowing users to extract spectra by clicking on a spatial pixel (optionally integrating over a small spatial region when extracting the spectrum); collapsing the cube to create moment maps, maximum-intensity projections, etc; the ability to fit basic line profiles to extracted spectra; add the ability to smooth data when dealing with low-signal data cubes. 
 
-Support for investigating multi-object spectroscopic data: users should be able to display an overview 2D image, and easily see what locations contain spectra. Users should be able to click on those points to examine the spectra.
+ * Support for investigating multi-object spectroscopic data: users should be able to display an overview 2D image, and easily see what locations contain spectra. Users should be able to click on those points to examine the spectra.
 
-Adding support for a new type of data linkage: users should be able to select a single point from a scatter plot, and view "thumbnail" details about that point (for example, a postage stamp or spectrum corresponding to the selected record). These thumbnails may be embedded in the catalog itself, or might be views into another image or cube.
+ * Adding support for a new type of data linkage: users should be able to select a single point from a scatter plot, and view "thumbnail" details about that point (for example, a postage stamp or spectrum corresponding to the selected record). These thumbnails may be embedded in the catalog itself, or might be views into another image or cube.
 
 Developing these features will involve getting regular feedback from other STScI scientists and engineers, as well as relevant test datasets. We are planning to hold bi-weekly teleconferences to discuss ongoing development.
 
