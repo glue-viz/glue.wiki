@@ -12,7 +12,7 @@ The near-term development of Glue will be driven by some of the specific JWST us
 
 Developing these features will involve getting regular feedback from other STScI scientists and engineers, as well as relevant test datasets. We are planning to hold bi-weekly teleconferences to discuss ongoing development.
 
-Parallel to this effort, we will prepare Glue for a first labeled release (v0.1), with a release goal of April 1, 2014. This aim of this release is to ensure Glue's current functionality is well-documented. This will depend on feedback from test users at STScI.
+Parallel to this effort, we will prepare Glue for a first labeled release (v0.1), with a release goal of April 1, 2014. This aim of this release is to ensure Glue's current functionality is well-documented. This will depend on feedback from test users at STScI. This release will enable gathering input from the wider community on desired features and improvements (with an emphasis on JWST needs, but not necessarily limited to those).
 
 ## Mid-term goals (2-6 months)
 
