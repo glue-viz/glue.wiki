@@ -17,3 +17,15 @@ I (jde) believe Chris already has thoughts on this; fix the following as necessa
 From a "high-level" vantage point, a spectrum data viewer would be created. In this viewer, one would be able to specify a set of tools (plugins?) that would allow for various operations, such as fitting (models), spectral math, navigation, over-plotting, etc.
 
 One approach involves using the already existing spectrum/PV slice extraction tools. Instead of simply being a tool, implement one of these as a full-fledged data viewer and make the "options" individual tools in and of themselves.
+
+### CB Thoughts on implementation and integration with Glue
+
+Right now I'm wresting with how this tool integrates with the rest of Glue. Most of Glue's UI right now focuses on selection / linked brushing. That doesn't seem directly relevant to the required functionality for a spectral analysis tool (aside from the fact that Glue would be useful for finding the region in a 3D cube to extract spectra from, and for examining the results of, say, subtracting a spectral model out of a full cube).
+
+One obvious area of overlap is the generic task of building MPL-based GUIs. There's a lot of code in Glue to implement pieces of the functionality needed here. We could refactor those pieces as needed, so that they can be extracted and used for a different purpose (spectral extraction). Some examples:
+
+  - The [echo](https://github.com/glue-viz/echo) and [widget properties](https://github.com/glue-viz/glue/blob/master/glue/qt/widget_properties.py) modules make it easy to wrap the state of GUIs inside python properties, and to attach callback functions to these properties
+  - There are functions in https://github.com/glue-viz/glue/blob/master/glue/qt/mouse_mode.py that enable different drawing operations on plots. Right now lots of these are coupled to defining ROIs for selection, but we could generalize them to perform drawing operations, and then use them to make it easier to aid in line ID
+ - There's a first attempt at spectral analysis in glue described at http://www.glueviz.org/en/latest/spectrum.html
+
+As I write this, I think the best way forward is to build a spectral line fitter prototype that uses Glue code where possible, but that doesn't initially try to fit into the main Glue UI per-se. I suspect that once something like that exists, we could nudge it into something that could become a Glue plugin tool or data viewer. 
