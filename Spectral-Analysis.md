@@ -8,6 +8,7 @@ This section of the wiki is intended to be a repository of discussion concerning
 * Existing implementations as examples of functionality:
     * [Specview](http://www.stsci.edu/institute/software_hardware/specview).
     * IRAF's splot
+    * [Glue Model Fitter](http://www.glueviz.org/en/latest/spectrum.html)
 
 ## Implementation
 
