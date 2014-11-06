@@ -26,6 +26,6 @@ One obvious area of overlap is the generic task of building MPL-based GUIs. Ther
 
   - The [echo](https://github.com/glue-viz/echo) and [widget properties](https://github.com/glue-viz/glue/blob/master/glue/qt/widget_properties.py) modules make it easy to wrap the state of GUIs inside python properties, and to attach callback functions to these properties
   - There are functions in https://github.com/glue-viz/glue/blob/master/glue/qt/mouse_mode.py that enable different drawing operations on plots. Right now lots of these are coupled to defining ROIs for selection, but we could generalize them to perform drawing operations, and then use them to make it easier to aid in line ID
- - There's a first attempt at spectral analysis in glue described at http://www.glueviz.org/en/latest/spectrum.html
+  - There's a first attempt at spectral analysis in glue described at http://www.glueviz.org/en/latest/spectrum.html
 
 As I write this, I think the best way forward is to build a spectral line fitter prototype that uses Glue code where possible, but that doesn't initially try to fit into the main Glue UI per-se. I suspect that once something like that exists, we could nudge it into something that could become a Glue plugin tool or data viewer. 
