@@ -29,3 +29,10 @@ One obvious area of overlap is the generic task of building MPL-based GUIs. Ther
   - There's a first attempt at spectral analysis in glue described at http://www.glueviz.org/en/latest/spectrum.html
 
 As I write this, I think the best way forward is to build a spectral line fitter prototype that uses Glue code where possible, but that doesn't initially try to fit into the main Glue UI per-se. I suspect that once something like that exists, we could nudge it into something that could become a Glue plugin tool or data viewer. 
+
+#### jde additional thoughts
+We've come to very much similar conclusions! There are two aspects I see where the multi-object viewing and data linking may come into play down the line. One is the manipulation of models in and of themselves, i.e. independent of "real" data. The thought is that one can have a model, or composite of models, in one viewer, and one or more spectra in other viewers, linked together.  Thus manipulations of a model can be made that would then be applied to the spectra, using ROI's to determine fit ranges, etc.
+
+The other aspect is similar to the case you have presented, extracted spectra from their source 2D image, but with a slight twist: mapping of objects in an image to their respective spectra. This is particularly relevant for THE NIRSpec MSA mode: using the mapping of the MSA between an image and resulting spectra, one could visualize, using ROI's, that relationship.
+
+Neither of these additional scenarios may fit the current GUI design, but using various individual aspects already developed for glue would go a long way to app development to handle these situations. The starting point would definitely be a simple 1D data viewer.
