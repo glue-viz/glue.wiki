@@ -62,6 +62,10 @@ on the command-line, and the glue application should open and show the ``boston_
 
 If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
 
+## Note on the Jupyter/web version of glue
+
+The Jupyter/web version of glue is still under active development, so rather than install it on participants computers, we will make use of notebooks powered by the mybinder.org service. Links to the notebooks we will use can be found [here](https://github.com/glue-viz/glue-jupyter/blob/master/README.md).
+
 ## Tutorial Schedule
 
 Note: the times below are approximate!
