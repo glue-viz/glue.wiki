@@ -53,13 +53,13 @@ If you find that conda is slow to install all dependencies, you can also create 
 
     conda create -n scipy2019-glue -c glueviz python=3.7
     conda activate scipy2019-glue
-    pip install glueviz
+    pip install PyQt5 glueviz
 
 ### If you don't use conda
 
 If you don't use conda, we recommend installing glue using pip:
 
-    pip install glueviz
+    pip install PyQt5 glueviz
 
 ## Downloading the required data
 
