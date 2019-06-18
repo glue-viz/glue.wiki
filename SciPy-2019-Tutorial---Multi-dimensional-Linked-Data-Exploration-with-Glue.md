@@ -1,8 +1,8 @@
-### Where/when
+## Where/when
 
 A tutorial on [glue](http://glueviz.org/), a Python application and library for Multi-dimensional Linked Data Exploration will take place on 9th July at SciPy 2019 (from 1:30 to 5:30 in Room 101).
 
-### Background
+## Background
 
 Glue is a Python application and library to explore relationships within and among related datasets. Its main features include:
 
@@ -13,4 +13,40 @@ Glue is a Python application and library to explore relationships within and amo
 * Full scripting capability. Glue is written in Python, and built on top of its standard scientific libraries (i.e., Numpy, Matplotlib, Scipy). Users can easily integrate their own python code for data input, cleaning, and analysis. Glue can now be used either as a Qt application, or inside Jupyter notebooks and Jupyter Lab.
 
 You can also see glue in action [in this short video](https://www.youtube.com/watch?v=qO3RQiRjWA4).
+
+## Installing glue
+
+### If you use conda
+
+If you are using conda, for this tutorial we recommend that you create a new environment to install glue and its dependencies. First, make sure your version of conda is up to date:
+
+    conda update -n root conda
+
+then create the environment and install glue with:
+
+    conda create -n scipy2019-glue -c glueviz python=3.7 glueviz
+
+This will ensure that you have the latest versions of all dependencies. To switch to this environment, you can use:
+
+    conda activate scipy2019-glue
+
+If you find that conda is slow to install all dependencies, you can also create an empty environment and pip install glue into it:
+
+    conda create -n scipy2019-glue -c glueviz python=3.7
+    conda activate scipy2019-glue
+    pip install glueviz
+
+### If you don't use conda
+
+If you don't use conda, we recommend installing glue using pip:
+
+    pip install glueviz
+
+## Testing out your installation
+
+To check if glue is correctly installed, type:
+
+    glue
+
+on the command-line, and the glue application should open. If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
 
