@@ -52,9 +52,12 @@ To get the data required for this tutorial, you can either download [this file](
 
 ## Testing out your installation
 
-To check if glue is correctly installed, type:
+To check if glue is correctly installed, go inside the data directory you downloaded in the previous step, and type:
 
-    glue
+    glue Planes/boston_planes_48h.csv
 
-on the command-line, and the glue application should open. If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
+on the command-line, and the glue application should open and show the ``boston_planes_48h`` dataset in the top left:
+
+
+If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
 
