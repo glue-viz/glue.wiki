@@ -64,23 +64,29 @@ If you run into any installation issues, you can email the main tutorial organiz
 
 ## Tutorial Schedule
 
-Installation - 15 minutes
-In my experience, even though we always hope people will come with everything pre-installed before the tutorial, there are always a few people who don’t, so I am budgeting 15 minutes at the start to make sure everyone is correctly set up.
+Note: the times below are approximate!
 
-Introduction to glue - 30 minutes
-I will spend 30 minutes of the tutorial giving an overview of the main concepts behind glue and the key functionality in the Qt and Jupyter versions of glue. This will be an informal high-level talk with time for participants to interrupt and ask questions.
+### 1:30pm - Introduction to glue
 
-Getting started with Qt glue - 45 minutes
-This will be a hands-on session where users will use example data provided and will load it into the Qt version of glue. They will learn how to make various types of visualizations interactively, as well as how to make selections in the data and see those selections propagate between visualizations. We will cover the basics of linking different datasets, and subsequently see how selections can propagate from one dataset to another.
+The tutorial will kick off with an overview of the main concepts behind glue and the key functionality in the Qt/desktop and Jupyter/web versions of glue. This will be an informal high-level presentation with time for participants to interrupt and ask questions.
 
-Customizing Qt glue - 30 minutes
-This will be a hands-on session looking at how we can write simple Python functions to add functionality to glue - for example a custom data loader, or a custom tool accessible via the menu bar.
+### 2:00pm - Getting started with Qt glue
 
-Break - 15 minutes
+This will be a hands-on session where participants will use example data provided and will load it into the Qt/desktop version of glue. They will learn how to make various types of visualizations interactively, as well as how to make selections in the data and see those selections propagate between visualizations. The tutorial will cover the basics of linking different datasets, and subsequently see how selections can propagate from one dataset to another.
 
-Using glue on a wider variety of data - 45 minutes
+### 3:00pm - Customizing Qt glue
+
+This will be a hands-on session looking at how participants can write simple Python functions to add functionality to glue - for example a custom data loader, or a custom tool accessible via the menu bar - without any knowledge of how to develop GUI code.
+
+### 3:30pm - Break
+
+### 3:45pm - Using glue on a wider variety of data
+
 In this hands-on session, participants will be encouraged to spend time using glue to explore their own data, writing custom data loaders if needed. We will also provide a selection of different datasets for users that don’t have their own data handy to try out.
 
-Using glue in Jupyter notebook and Lab - 1 hour
+### 4:30pm - Using glue in Jupyter notebook and Lab
+
 In this last hands-on session, we will go through the steps of getting started with glue in Jupyter Notebook and Lab, using the same data as in the Qt tutorial. If time permits, participants will be encouraged to also try out their own data in this version of glue.
+
+### 5:30pm - End
 
