@@ -62,3 +62,5 @@ on the command-line, and the glue application should open and show the ``boston_
 
 If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
 
+## Tutorial Schedule
+
