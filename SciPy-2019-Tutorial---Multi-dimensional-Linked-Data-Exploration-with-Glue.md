@@ -58,6 +58,7 @@ To check if glue is correctly installed, go inside the data directory you downlo
 
 on the command-line, and the glue application should open and show the ``boston_planes_48h`` dataset in the top left:
 
+![desktop_screenshot](https://user-images.githubusercontent.com/314716/59671105-fd38a700-91b4-11e9-86ff-fcc2b2d7c741.png)
 
 If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
 
