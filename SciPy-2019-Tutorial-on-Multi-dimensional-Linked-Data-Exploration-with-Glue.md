@@ -4,6 +4,10 @@ A tutorial on [glue](http://glueviz.org/), a Python application and library for 
 
 The tutorial will be led by Thomas Robitaille - for any questions ahead of the tutorial, you can email thomas.robitaille@gmail.com.
 
+## Target audience
+
+The intended audience are participants from any discipline that are interested in learning more about glue and how to use and customize it. No Python experience is required for the parts related to learning about the Qt graphical user interface, and basic Python knowledge will be needed for participants who want to customize the Qt application or try out the Jupyter/web version. Participants of all levels of Python expertise are welcome!
+
 ## Background
 
 Glue is a Python application and library to explore relationships within and among related datasets. Its main features include:
