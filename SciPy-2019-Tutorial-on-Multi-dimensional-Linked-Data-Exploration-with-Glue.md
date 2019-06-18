@@ -1,6 +1,8 @@
 ## Where/when/who
 
-A tutorial on [glue](http://glueviz.org/), a Python application and library for Multi-dimensional Linked Data Exploration will take place on 9th July at SciPy 2019 (from 1:30 to 5:30 in Room 101). The tutorial will be led by Thomas Robitaille - for any questions ahead of the tutorial, you can email thomas.robitaille@gmail.com.
+A tutorial on [glue](http://glueviz.org/), a Python application and library for Multi-dimensional Linked Data Exploration will take place on 9th July at SciPy 2019 (from 1:30 to 5:30 in Room 101).
+
+The tutorial will be led by Thomas Robitaille - for any questions ahead of the tutorial, you can email thomas.robitaille@gmail.com.
 
 ## Background
 
