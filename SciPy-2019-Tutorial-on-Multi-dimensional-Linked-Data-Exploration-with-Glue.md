@@ -6,7 +6,7 @@ The tutorial will be led by Thomas Robitaille - for any questions ahead of the t
 
 ## Target audience
 
-The intended audience are participants from any discipline that are interested in learning more about glue and how to use and customize it. No Python experience is required for the parts related to learning about the Qt graphical user interface, and basic Python knowledge will be needed for participants who want to customize the Qt application or try out the Jupyter/web version. Participants of all levels of Python expertise are welcome!
+The intended audience are participants from any discipline that are interested in learning more about glue and how to use it to explore data, as well as how to customize it. No Python experience is required for the parts related to learning about the Qt graphical user interface, and basic Python knowledge will be needed for participants who want to customize the Qt application or try out the Jupyter/web version. Participants of all levels of Python expertise are welcome!
 
 ## Background
 
