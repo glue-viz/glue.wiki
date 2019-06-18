@@ -16,6 +16,8 @@ You can also see glue in action [in this short video](https://www.youtube.com/wa
 
 ## Installing glue
 
+Note: Glue works on MacOS X, Linux, and Windows, and supports Python 2.7, 3.6, and 3.7. For complete installation instructions, see the [glue documentation](http://docs.glueviz.org/en/stable/installation/installation.html). Below we provide a summary of the most common methods for installing glue.
+
 ### If you use conda
 
 If you are using conda, for this tutorial we recommend that you create a new environment to install glue and its dependencies. First, make sure your version of conda is up to date:
@@ -41,6 +43,12 @@ If you find that conda is slow to install all dependencies, you can also create 
 If you don't use conda, we recommend installing glue using pip:
 
     pip install glueviz
+
+## Downloading the required data
+
+To get the data required for this tutorial, you can either download [this file](https://github.com/glue-viz/glue-example-data/archive/master.zip) or you can clone the glue data repository:
+
+    git clone https://github.com/glue-viz/glue-example-data.git
 
 ## Testing out your installation
 
