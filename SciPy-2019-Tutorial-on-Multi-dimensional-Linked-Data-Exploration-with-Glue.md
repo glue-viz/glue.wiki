@@ -1,3 +1,14 @@
+## Contents
+
+* [Where/when/who](#wherewhenwho)
+* [Target audience](#target-audience)
+* [Background](#background)
+* [Installing glue](#installing-glue)
+* [Downloading the required data](#downloading-the-required-data)
+* [Testing out your installation](#testing-out-your-installation)
+* [Note on the Jupyter/web version of glue](#note-on-the-jupyterweb-version-of-glue)
+* [Tutorial Schedule](#tutorial-schedule)
+
 ## Where/when/who
 
 A tutorial on [glue](http://glueviz.org/), a Python application and library for Multi-dimensional Linked Data Exploration will take place on 9th July at SciPy 2019 (from 1:30pm to 5:30pm in Room 101).
