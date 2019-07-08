@@ -9,6 +9,7 @@
 * [Note on the Jupyter/web version of glue](#note-on-the-jupyterweb-version-of-glue)
 * [Tutorial Schedule](#tutorial-schedule)
 * [Running notes/questions](#running-notesquestions)
+* [Jupyter notebooks](#jupyter-notebooks)
 
 ## Where/when/who
 
@@ -115,3 +116,10 @@ In this last hands-on session, we will go through the steps of getting started w
 ## Running notes/questions
 
 Participants can take notes about issues or ask questions in [this Google Doc](https://docs.google.com/document/d/1wnBpF-18r5Yz8_VO8ppV7BtkWNzr1HdOWkR0cLk25O4/edit?usp=sharing).
+
+## Jupyter notebooks
+
+You can open the required Jupyter notebooks using the following links:
+
+* [glue-jupyter notebooks on MyBinder](https://mybinder.org/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
+* [glue-jupyter notebooks on custom BinderHub server](http://34.68.235.215/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
