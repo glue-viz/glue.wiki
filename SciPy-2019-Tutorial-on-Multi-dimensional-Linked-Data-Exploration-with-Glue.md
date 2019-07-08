@@ -8,9 +8,9 @@
 * [Testing out your installation](#testing-out-your-installation)
 * [Tutorial Schedule](#tutorial-schedule)
 * [Running notes/questions](#running-notesquestions)
-* [Example code](#example-code)
+* [Scripts](#scripts)
+* [Exploration time](#exploration-time)
 * [Jupyter notebooks](#jupyter-notebooks)
-* [Trying out plugins](#trying-out-plugins)
 * [More data](#more-data)
 
 ## Where/when/who
@@ -115,34 +115,12 @@ In this last hands-on session, we will go through the steps of getting started w
 
 Participants can take notes about issues or ask questions in [this Google Doc](https://docs.google.com/document/d/1wnBpF-18r5Yz8_VO8ppV7BtkWNzr1HdOWkR0cLk25O4/edit?usp=sharing).
 
-## Exploration time
 
-The tutorial will include time for you to explore glue, for example to try and use it on your own data.
-
-If you are interested in trying out some of the available plugins, including domain-specific plugins, take a look at the [list of available plugins](http://docs.glueviz.org/en/stable/customizing_guide/available_plugins.html) which includes easy installation instructions for the plugins.
-
-If you don't have data to read in to glue available, or need ideas of things to look at, take a look at the data inside the ``Taxis`` directory in **glue-example-data**. This contains a record of all taxi trips in New York over the course of a month and a satellite image of New York. Try installing the **glue-geospatial** plugin (see the list of plugins above), and then load in both datasets, and try and link them by longitude/latitude. You should be able to overlay the taxi data on the satellite image! Then have fun exploring the data. If you don't see the ``Taxis`` folder, make sure you have the latest version of the glue-example-data directory (see [here](#downloading-the-required-data) for more details)
-
-## Jupyter notebooks
-
-You can open the required Jupyter notebooks using the following links:
-
-* [glue-jupyter notebooks on MyBinder](https://mybinder.org/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
-* [glue-jupyter notebooks on custom BinderHub server](http://34.68.235.215/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
-
-## More data
-
-In addition to the data in the [glue-example-data](#downloading-the-required-data), you may want to try out some of the following larger datasets:
-
-* A file containing 10 million rows of plane positions - [Download](https://github.com/glue-viz/adsb-data/releases/download/v1.1/) [1Gb]
-* Astronomy: TGAS subset of GAIA DR1 - [Download](http://vaex.astro.rug.nl/data/tgas.hdf5) [0.6Gb]
-
-## Example code
+## Scripts
 
 ### Script to launch glue programmatically
 
 ```python
-
 from glue.core import DataCollection
 from glue.core.link_helpers import LinkSame
 from glue.core.data_factories import load_data
@@ -212,3 +190,25 @@ def read_plane_data(filename):
     data['distance'] = np.hypot(data['x'], data['y'])
     return data
 ```
+
+## Exploration time
+
+The tutorial will include time for you to explore glue, for example to try and use it on your own data.
+
+If you are interested in trying out some of the available plugins, including domain-specific plugins, take a look at the [list of available plugins](http://docs.glueviz.org/en/stable/customizing_guide/available_plugins.html) which includes easy installation instructions for the plugins.
+
+If you don't have data to read in to glue available, or need ideas of things to look at, take a look at the data inside the ``Taxis`` directory in **glue-example-data**. This contains a record of all taxi trips in New York over the course of a month and a satellite image of New York. Try installing the **glue-geospatial** plugin (see the list of plugins above), and then load in both datasets, and try and link them by longitude/latitude. You should be able to overlay the taxi data on the satellite image! Then have fun exploring the data. If you don't see the ``Taxis`` folder, make sure you have the latest version of the glue-example-data directory (see [here](#downloading-the-required-data) for more details)
+
+## Jupyter notebooks
+
+You can open the required Jupyter notebooks using the following links:
+
+* [glue-jupyter notebooks on MyBinder](https://mybinder.org/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
+* [glue-jupyter notebooks on custom BinderHub server](http://34.68.235.215/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
+
+## More data
+
+In addition to the data in the [glue-example-data](#downloading-the-required-data), you may want to try out some of the following larger datasets:
+
+* A file containing 10 million rows of plane positions - [Download](https://github.com/glue-viz/adsb-data/releases/download/v1.1/) [1Gb]
+* Astronomy: TGAS subset of GAIA DR1 - [Download](http://vaex.astro.rug.nl/data/tgas.hdf5) [0.6Gb]
