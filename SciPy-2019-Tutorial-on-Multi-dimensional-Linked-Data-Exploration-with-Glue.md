@@ -115,6 +115,7 @@ In this last hands-on session, we will go through the steps of getting started w
 
 Participants can take notes about issues or ask questions in [this Google Doc](https://docs.google.com/document/d/1wnBpF-18r5Yz8_VO8ppV7BtkWNzr1HdOWkR0cLk25O4/edit?usp=sharing).
 
+The detailed plan for the instructors can be found [here](https://docs.google.com/document/d/1B0F_uTLOzP11JUJRdjS8K54FDLEbgc2gefYSrp4qMiY/edit) - feel free to take a look if you missed a particular command or step!
 
 ## Scripts
 
