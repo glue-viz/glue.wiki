@@ -10,6 +10,7 @@
 * [Running notes/questions](#running-notesquestions)
 * [Jupyter notebooks](#jupyter-notebooks)
 * [Trying out plugins](#trying-out-plugins)
+* [More data](#more-data)
 
 ## Where/when/who
 
@@ -123,3 +124,10 @@ You can open the required Jupyter notebooks using the following links:
 ## Trying out plugins
 
 If you are interested in trying out some of the available plugins, including domain-specific plugins, take a look at the [list of available plugins](http://docs.glueviz.org/en/stable/customizing_guide/available_plugins.html) which includes easy installation instructions for the plugins.
+
+## More data
+
+In addition to the data in the [glue-example-data](#downloading-the-required-data), you may want to try out some of the following datasets:
+
+* A file containing 10 million rows of plane positions - [Download](https://github.com/glue-viz/adsb-data/releases/download/v1.1/) [1Gb]
+* Any of the [example datasets for the Vaex package](https://vaex.readthedocs.io/en/latest/datasets.html) package [some are very large!]
