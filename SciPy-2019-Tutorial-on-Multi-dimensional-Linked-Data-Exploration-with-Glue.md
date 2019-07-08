@@ -9,6 +9,7 @@
 * [Tutorial Schedule](#tutorial-schedule)
 * [Running notes/questions](#running-notesquestions)
 * [Jupyter notebooks](#jupyter-notebooks)
+* [Trying out plugins](#trying-out-plugins)
 
 ## Where/when/who
 
@@ -118,3 +119,7 @@ You can open the required Jupyter notebooks using the following links:
 
 * [glue-jupyter notebooks on MyBinder](https://mybinder.org/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
 * [glue-jupyter notebooks on custom BinderHub server](http://34.68.235.215/v2/gh/glue-viz/glue-jupyter/master?filepath=notebooks)
+
+## Trying out plugins
+
+If you are interested in trying out some of the available plugins, including domain-specific plugins, take a look at the [list of available plugins](http://docs.glueviz.org/en/stable/customizing_guide/available_plugins.html) which includes easy installation instructions for the plugins.
