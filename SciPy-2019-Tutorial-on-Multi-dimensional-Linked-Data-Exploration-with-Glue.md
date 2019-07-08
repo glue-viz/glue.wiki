@@ -8,6 +8,7 @@
 * [Testing out your installation](#testing-out-your-installation)
 * [Tutorial Schedule](#tutorial-schedule)
 * [Running notes/questions](#running-notesquestions)
+* [Example code](#example-code)
 * [Jupyter notebooks](#jupyter-notebooks)
 * [Trying out plugins](#trying-out-plugins)
 * [More data](#more-data)
@@ -131,3 +132,40 @@ In addition to the data in the [glue-example-data](#downloading-the-required-dat
 
 * A file containing 10 million rows of plane positions - [Download](https://github.com/glue-viz/adsb-data/releases/download/v1.1/) [1Gb]
 * Any of the [example datasets for the Vaex package](https://vaex.readthedocs.io/en/latest/datasets.html) package
+
+## Example code
+
+Script to launch glue programmatically and set up viewers and links:
+
+    from glue.core import DataCollection
+    from glue.core.link_helpers import LinkSame
+    from glue.core.data_factories import load_data
+    from glue.app.qt.application import GlueApplication
+    from glue.viewers.scatter.qt.data_viewer import ScatterViewer
+    from glue.viewers.image.qt.data_viewer import ImageViewer
+
+    image = load_data('w5.fits')
+    catalog = load_data('w5_psc.csv')
+    dc = DataCollection([image, catalog])
+
+    dc.add_link(LinkSame(image.id['Right Ascension'], catalog.id['RAJ2000']))
+    dc.add_link(LinkSame(image.id['Declination'], catalog.id['DEJ2000']))
+
+    app = GlueApplication(dc)
+
+    image_viewer = app.new_data_viewer(ImageViewer)
+    image_viewer.add_data(image)
+    image_viewer.add_data(catalog)
+    image_viewer.viewer_size = (500, 500)
+
+    image_viewer.state.layers[0].percentile = 99
+
+    scatter_viewer = app.new_data_viewer(ScatterViewer)
+    scatter_viewer.add_data(catalog)
+    scatter_viewer.viewer_size = (500, 500)
+    scatter_viewer.position = (500, 0)
+
+    scatter_viewer.state.x_att = catalog.id['[4.5]-[5.8]']
+    scatter_viewer.state.y_att = catalog.id['[5.8]-[8.0]']
+
+    app.start()
