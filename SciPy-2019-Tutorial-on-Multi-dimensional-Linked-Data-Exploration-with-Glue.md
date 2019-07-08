@@ -6,7 +6,6 @@
 * [Installing glue](#installing-glue)
 * [Downloading the required data](#downloading-the-required-data)
 * [Testing out your installation](#testing-out-your-installation)
-* [Note on the Jupyter/web version of glue](#note-on-the-jupyterweb-version-of-glue)
 * [Tutorial Schedule](#tutorial-schedule)
 * [Running notes/questions](#running-notesquestions)
 * [Jupyter notebooks](#jupyter-notebooks)
@@ -80,10 +79,6 @@ on the command-line, and the glue application should open and show the ``boston_
 ![desktop_screenshot](https://user-images.githubusercontent.com/314716/59671105-fd38a700-91b4-11e9-86ff-fcc2b2d7c741.png)
 
 If you run into any installation issues, you can email the main tutorial organizer at thomas.robitaille@gmail.com or open an issue in this repository.
-
-## Note on the Jupyter/web version of glue
-
-The Jupyter/web version of glue is still under active development, so rather than install it on participants computers, we will make use of notebooks powered by the http://mybinder.org service. Links to the notebooks we will use can be found [here](https://github.com/glue-viz/glue-jupyter/blob/master/README.md).
 
 ## Tutorial Schedule
 
