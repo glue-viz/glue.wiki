@@ -8,7 +8,7 @@
 * [Testing out your installation](#testing-out-your-installation)
 * [Note on the Jupyter/web version of glue](#note-on-the-jupyterweb-version-of-glue)
 * [Tutorial Schedule](#tutorial-schedule)
-* [Running Notes and Questions](#running-notesquestions)
+* [Running notes/questions](#running-notesquestions)
 
 ## Where/when/who
 
