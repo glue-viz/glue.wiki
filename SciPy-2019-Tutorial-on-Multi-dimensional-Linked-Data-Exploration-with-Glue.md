@@ -162,10 +162,10 @@ app.start()
 from glue.config import menubar_plugin
 
 
-@menubar_plugin("Make all data purple")
+@menubar_plugin("Make all data orange")
 def my_plugin(session, data_collection):
     for data in data_collection:
-        data.style.color = 'purple'
+        data.style.color = 'orange'
 ```
 
 ### Plugin with custom data loader
