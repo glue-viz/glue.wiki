@@ -4,6 +4,7 @@
 * [Target audience](#target-audience)
 * [Background](#background)
 * [Installing glue](#installing-glue)
+* [Updating glue](#updating-glue)
 * [Downloading the required data](#downloading-the-required-data)
 * [Testing out your installation](#testing-out-your-installation)
 * [Tutorial Schedule](#tutorial-schedule)
