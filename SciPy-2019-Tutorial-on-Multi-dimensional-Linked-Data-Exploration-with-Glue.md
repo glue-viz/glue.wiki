@@ -65,6 +65,16 @@ If you don't use conda, we recommend installing glue using pip:
 
     pip install PyQt5 glueviz
 
+## Updating glue
+
+If you already have glue installed in a conda environment and want to update it, you should be able to do this with:
+
+    conda install -c glueviz glueviz=0.15
+
+and if you are using pip, you can instead do:
+
+    pip install glueviz --upgrade
+
 ## Downloading the required data
 
 To get the data required for this tutorial, you can either download [this file](https://github.com/glue-viz/glue-example-data/archive/master.zip) or you can clone the glue data repository:
